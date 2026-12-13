@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticketing & Support Management System</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Ticketing & Support Management System. A modern platform for issue resolution, agent assignment, dashboards, settings, and analytics.">
+    <meta name="author" content="SupportSystem team">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    
+    <!-- DataTables CSS -->
+    <link href="https://cdn.datatables.net/2.0.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link href="/static/css/style.css?v=1.1.1" rel="stylesheet">
+</head>
+<body>
+    <!-- Main mounting point of our single-page application -->
+    <div id="app-root">
+        <!-- Loader / Spinner while JavaScript starts -->
+        <div class="d-flex flex-column justify-content-center align-items-center w-100 min-vh-100 bg-light text-dark" id="initial-loader">
+            <div class="spinner-border text-primary mb-3" style="width: 3rem; height: 3rem;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <h4 class="font-heading">Loading Support System...</h4>
+        </div>
+    </div>
+
+    <!-- Modal Containers -->
+    <div class="modal fade" id="global-modal" tabindex="-1" aria-labelledby="global-modal-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" id="global-modal-dialog">
+            <div class="modal-content" id="global-modal-content">
+                <!-- Content will be injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="app-toast" class="toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="toast-message-body">
+                    <!-- Dynamic toast message -->
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebar-overlay" class="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+    <!-- jQuery and Bootstrap 5 JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/2.0.8/js/dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/2.0.8/js/dataTables.bootstrap5.min.js"></script>
+    
+    <!-- Chart.js for analytics graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Application Scripts -->
+    <script src="/static/js/api.js?v=1.1.0"></script>
+    <script src="/static/js/charts.js?v=1.1.0"></script>
+    <script src="/static/js/ui.js?v=1.1.5"></script>
+    <script src="/static/js/app.js?v=1.1.2"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    environment:
+      - SECRET_KEY=prod-secret-key-99999
+      - JWT_SECRET=prod-jwt-secret-key-88888
+      - DATABASE_URL=sqlite:////app/ticketing_system.db
+    restart: always
